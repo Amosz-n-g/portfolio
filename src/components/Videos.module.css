@@ -1,0 +1,161 @@
+.section {
+  padding: var(--space-24) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  border: 1px solid var(--border);
+  background-color: var(--black-2);
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--sage-border);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border);
+}
+
+.cardIndex {
+  font-size: var(--fs-xs);
+  color: var(--sage-dim);
+  letter-spacing: 0.1em;
+}
+
+.cardType {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.12em;
+  color: var(--sage);
+  border: 1px solid var(--sage-border);
+  padding: 2px 6px;
+  background-color: var(--sage-faint);
+}
+
+.embedWrap {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  background-color: var(--black-3);
+  cursor: pointer;
+}
+
+.iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.thumbWrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(60%) brightness(0.6);
+  transition: filter 0.2s ease;
+}
+
+.thumbWrap:hover .thumb {
+  filter: grayscale(20%) brightness(0.75);
+}
+
+.scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.15) 2px,
+    rgba(0,0,0,0.15) 4px
+  );
+  pointer-events: none;
+}
+
+.playOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.playBtn {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--sage);
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--sage);
+  background-color: rgba(11, 11, 11, 0.7);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.thumbWrap:hover .playBtn {
+  background-color: var(--sage);
+  color: var(--black);
+}
+
+.playLabel {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.2em;
+  color: var(--sage);
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.cardTitle {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--white);
+  line-height: var(--lh-tight);
+}
+
+.cardVenue {
+  font-size: var(--fs-xs);
+  letter-spacing: 0.1em;
+  color: var(--white-faint);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
