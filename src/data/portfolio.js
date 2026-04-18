@@ -1,24 +1,24 @@
 export const PERSON = {
   // TEMPLATE: Replace with your name
-  name: "ALEX MERCER",
+  name: "AMOS ZHANG",
   // TEMPLATE: Replace with your title/role
-  title: "SOFTWARE ENGINEER",
+  title: "SOFTWARE/ML ENGINEER",
   // TEMPLATE: Replace with your location
-  location: "SAN FRANCISCO, CA",
+  location: "TORONTO, CANADA",
   // TEMPLATE: Replace with your contact email
-  email: "alex@example.com",
+  email: "amos.youshan@gmail.com",
   // TEMPLATE: Replace with your GitHub username URL
-  github: "https://github.com/alexmercer",
+  github: "https://github.com/Amosz-n-g",
   // TEMPLATE: Replace with your LinkedIn URL (or remove the key if unused)
-  linkedin: "https://linkedin.com/in/alexmercer",
+  linkedin: "https://www.linkedin.com/in/amos-zhang-2051362bb/",
   // TEMPLATE: Write a 2–4 sentence personal statement
   statement: [
-    "I build systems that operate at the intersection of performance and clarity.",
-    "My focus is distributed infrastructure, developer tooling, and the quiet craft of making complex things legible.",
-    "Previously at Stripe and Vercel. Currently independent, working on problems I find genuinely interesting.",
+    "I build tools that embrace mathematical elegance and combines it with a pragmatic focus on real-world impact. I have a particular affinity for systems that operate at the intersection of software and machine learning.",
+    "I love to explore new frontier technologies and am always on the lookout for interesting problems to sink my teeth into.",
+    "I'm interested to learn about system design, network protocols, distributed systems, and the theoretical aspects of computer science.",
   ],
   // TEMPLATE: Add 2–5 skills or focus areas shown under the statement
-  tags: ["SYSTEMS DESIGN", "RUST / GO", "DISTRIBUTED SYSTEMS", "OPEN SOURCE", "DEV TOOLING"],
+  tags: ["SYSTEMS DESIGN", "ML THEORY", "COMPUTER VISION"],
 }
 
 export const PROJECTS = [
@@ -26,49 +26,19 @@ export const PROJECTS = [
   {
     id: "proj-01",
     // TEMPLATE: Project name (all caps recommended for aesthetic)
-    name: "HYPERPLANE",
+    name: "Self-Questioning Tutor",
     // TEMPLATE: One-line description
-    tagline: "A zero-dependency HTTP routing engine for edge runtimes",
+    tagline: "Helping students with ASD through metacognitive scaffolding",
     // TEMPLATE: 2–3 sentence description
     description:
-      "Built for environments where startup time is measured in microseconds. Hyperplane compiles route trees at build time and ships a ~4 KB runtime with no allocations on the hot path.",
+      "A machine learning-based tutoring system designed to support students with Autism Spectrum Disorder (ASD) in developing their question-asking skills. The system uses natural language processing to analyze student interactions and provide personalized feedback.",
     // TEMPLATE: Replace with your actual GitHub repo URL
-    url: "https://github.com/alexmercer/hyperplane",
+    url: "https://github.com/Amosz-n-g/self-questioning-tutor",
     // TEMPLATE: Tech stack tags
-    stack: ["RUST", "WASM", "EDGE"],
+    stack: ["DJANGO", "FAIRSEQ"],
     // TEMPLATE: Short stat or badge (stars, version, etc.) — or leave empty string
-    stat: "★ 1.2K",
-  },
-  {
-    id: "proj-02",
-    name: "LOGSEAM",
-    tagline: "Structured log aggregation with a query DSL",
-    description:
-      "LogSeam ingests arbitrary log streams, enforces a schema at the boundary, and exposes a SQL-like query interface for slicing across time and service dimensions.",
-    url: "https://github.com/alexmercer/logseam",
-    stack: ["GO", "SQLITE", "CLI"],
-    stat: "★ 340",
-  },
-  {
-    id: "proj-03",
-    name: "CARTO",
-    tagline: "Terminal-first project dependency visualizer",
-    description:
-      "Renders your monorepo's internal dependency graph as an ASCII diagram directly in the terminal. Supports npm, pnpm, cargo, and go workspaces.",
-    url: "https://github.com/alexmercer/carto",
-    stack: ["TYPESCRIPT", "NODE", "TERMINAL"],
-    stat: "★ 88",
-  },
-  {
-    id: "proj-04",
-    name: "VAULTFILE",
-    tagline: "Encrypted secrets management for CI pipelines",
-    description:
-      "A single-binary secrets manager that integrates with GitHub Actions and GitLab CI. Secrets are encrypted at rest using age and never touch a third-party server.",
-    url: "https://github.com/alexmercer/vaultfile",
-    stack: ["RUST", "AGE", "CI/CD"],
-    stat: "v0.8.1",
-  },
+    stat: "",
+  }
 ]
 
 export const VIDEOS = [
@@ -77,26 +47,26 @@ export const VIDEOS = [
   {
     id: "vid-01",
     // TEMPLATE: YouTube video ID (the "v=" value from the URL)
-    youtubeId: "dQw4w9WgXcQ",
+    youtubeId: "WMDM8qM8wUM",
     // TEMPLATE: Video title
-    title: "BUILDING A ZERO-ALLOC HTTP ROUTER IN RUST",
+    title: "Difference Goggles: Easy vision tracing",
     // TEMPLATE: Context label (talk, screencast, podcast, etc.)
-    type: "CONFERENCE TALK",
+    type: "PORTFOLIO",
     // TEMPLATE: Event or venue name
-    venue: "RustConf 2024",
+    venue: "MIT-Maker Portfolio",
   },
   {
     id: "vid-02",
-    youtubeId: "dQw4w9WgXcQ",
-    title: "STRUCTURED LOGGING IS STILL MISUNDERSTOOD",
-    type: "SCREENCAST",
-    venue: "Personal Channel",
+    youtubeId: "H5n2OtjETRE",
+    title: "Refraction Copilot",
+    type: "PORTFOLIO",
+    venue: "MIT-Maker Portfolio",
   },
   {
     id: "vid-03",
-    youtubeId: "dQw4w9WgXcQ",
-    title: "HOW I STRUCTURE LARGE RUST PROJECTS",
-    type: "WORKSHOP",
-    venue: "Systems Coffee, SF",
+    youtubeId: "rppoQIDL_C8",
+    title: "Self-Questioning Tutor: Helping students with ASD through metacognitive scaffolding",
+    type: "PORTFOLIO",
+    venue: "MIT-Maker Portfolio",
   },
 ]

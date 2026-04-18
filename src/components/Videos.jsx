@@ -65,7 +65,7 @@ export default function Videos() {
     <section id="videos" className={styles.section}>
       <div className="container">
         <div className="section-header">
-          <span className="label">TALKS & SCREENCASTS</span>
+          <span className="label">DEMOS & VIDEOS</span>
           <div className="section-header-line" />
           <span className="section-index">[ {VIDEOS.length} ENTRIES ]</span>
         </div>
